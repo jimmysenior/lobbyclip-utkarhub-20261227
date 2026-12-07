@@ -1836,6 +1836,38 @@
     "free_tier_verified_date": "2025-01-01"
   },
   {
+    "name": "D20 Bench",
+    "tagline": "Code-Graded Benchmark for LLMs as 5E Game Masters",
+    "website": "https://d20bench.com",
+    "categories": [
+      "llm",
+      "code"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "d20-bench",
+    "logo_url": "https://logo.clearbit.com/d20bench.com",
+    "free_alternatives": []
+  },
+  {
     "name": "Death Plan Switch, a self",
     "tagline": "hosted dead man's switch for solo devs",
     "website": "https://deathplanswitch.com/",
@@ -1931,6 +1963,37 @@
     "status": "active",
     "id": "deltix",
     "logo_url": "https://logo.clearbit.com/app.deltix.ai",
+    "free_alternatives": []
+  },
+  {
+    "name": "Device, a free open",
+    "tagline": "source DAW for Mac, Windows and Linux",
+    "website": "https://devicedaw.github.io/",
+    "categories": [
+      "llm"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "device-a-free-open",
+    "logo_url": "https://logo.clearbit.com/devicedaw.github.io",
     "free_alternatives": []
   },
   {
@@ -2224,7 +2287,12 @@
       "agent-skills",
       "ai-jobs",
       "filesystem",
-      "llm"
+      "llm",
+      "i-jepa",
+      "jepa",
+      "bitcoin",
+      "backup",
+      "configuration"
     ],
     "pricing": {
       "has_free_tier": true,
@@ -2734,6 +2802,37 @@
     "free_alternatives": []
   },
   {
+    "name": "Fuck it",
+    "tagline": "how I surrendered my privacy to agents",
+    "website": "https://dthree.github.io/posts/surrendered-my-privacy-to-agents/",
+    "categories": [
+      "agents"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "fuck-it",
+    "logo_url": "https://logo.clearbit.com/dthree.github.io",
+    "free_alternatives": []
+  },
+  {
     "id": "gamma-app",
     "name": "Gamma",
     "tagline": "AI presentation and document builder — create polished decks from a prompt",
@@ -3003,6 +3102,37 @@
     "status": "active",
     "id": "glashtte-trash-clock",
     "logo_url": "https://logo.clearbit.com/niklasroy.com",
+    "free_alternatives": []
+  },
+  {
+    "name": "GoModel",
+    "tagline": "an open-source AI gateway – LiteLLM alternative",
+    "website": "https://gomodel.enterpilot.io/",
+    "categories": [
+      "llm"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "gomodel",
+    "logo_url": "https://logo.clearbit.com/gomodel.enterpilot.io",
     "free_alternatives": []
   },
   {
@@ -3379,6 +3509,40 @@
     "status": "active",
     "id": "hnwatch",
     "logo_url": "https://logo.clearbit.com/hn.watch",
+    "free_alternatives": []
+  },
+  {
+    "name": "How To Train Your Gpt Zh",
+    "tagline": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+    "website": "https://space.bilibili.com/20607571",
+    "categories": [
+      "llm"
+    ],
+    "tags": [
+      "open-source",
+      "github",
+      "chinese",
+      "deep-learning",
+      "from-scratch"
+    ],
+    "pricing": {
+      "has_free_tier": true,
+      "free_details": "Open source",
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": true,
+      "docs_url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh/blob/main/README.md",
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "how-to-train-your-gpt-zh",
+    "logo_url": "https://logo.clearbit.com/space.bilibili.com",
     "free_alternatives": []
   },
   {
@@ -4111,6 +4275,37 @@
     "status": "active",
     "id": "loss-a-tiny-satire-about-ai-progress",
     "logo_url": "https://logo.clearbit.com/workatloss.com",
+    "free_alternatives": []
+  },
+  {
+    "name": "Low",
+    "tagline": "Poly Version of Helsinki",
+    "website": "https://helsinki.catjam.fi/",
+    "categories": [
+      "llm"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "low",
+    "logo_url": "https://logo.clearbit.com/helsinki.catjam.fi",
     "free_alternatives": []
   },
   {
@@ -5171,6 +5366,37 @@
     "free_tier_verified_date": "2025-01-01"
   },
   {
+    "name": "Opsh",
+    "tagline": "A terminal AI assistant for Linux servers over SSH",
+    "website": "https://opsh.dev/",
+    "categories": [
+      "llm"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "opsh",
+    "logo_url": "https://logo.clearbit.com/opsh.dev",
+    "free_alternatives": []
+  },
+  {
     "id": "otter-ai",
     "name": "Otter.ai",
     "tagline": "AI meeting transcription and summarization with calendar integration",
@@ -5656,6 +5882,69 @@
     "status": "active",
     "id": "proton-drive-for-linux",
     "logo_url": "https://logo.clearbit.com/oss.lsantos.dev",
+    "free_alternatives": []
+  },
+  {
+    "name": "Pryzmera",
+    "tagline": "Fast PDF viewer fully rendering on the GPU",
+    "website": "https://pryzmera.com/",
+    "categories": [
+      "llm"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "pryzmera",
+    "logo_url": "https://logo.clearbit.com/pryzmera.com",
+    "free_alternatives": []
+  },
+  {
+    "name": "Pump Up",
+    "tagline": "Build agentic workflows to grow your startup",
+    "website": "https://pumpup.com",
+    "categories": [
+      "image",
+      "agents"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "pump-up",
+    "logo_url": "https://logo.clearbit.com/pumpup.com",
     "free_alternatives": []
   },
   {
@@ -6616,6 +6905,41 @@
     "status": "active",
     "id": "stackdome",
     "logo_url": "https://logo.clearbit.com/stackdome.com",
+    "free_alternatives": []
+  },
+  {
+    "name": "Sthiti",
+    "tagline": "A language model that keeps learning, one fact at a time, with or without an ans",
+    "website": "https://sthiti.embedding.in",
+    "categories": [
+      "llm",
+      "embeddings"
+    ],
+    "tags": [
+      "open-source",
+      "github",
+      "ai-safety",
+      "continual-learning",
+      "interpretability"
+    ],
+    "pricing": {
+      "has_free_tier": true,
+      "free_details": "Open source",
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": true,
+      "docs_url": "https://github.com/NandhaKishorM/sthiti/blob/main/README.md",
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "sthiti",
+    "logo_url": "https://logo.clearbit.com/sthiti.embedding.in",
     "free_alternatives": []
   },
   {
@@ -7718,6 +8042,37 @@
     "status": "active",
     "id": "wallhop",
     "logo_url": "https://logo.clearbit.com/wallhop.io",
+    "free_alternatives": []
+  },
+  {
+    "name": "Warpspec",
+    "tagline": "TLA+ model checking on a GPU, 4,600× faster than TLC",
+    "website": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+    "categories": [
+      "llm"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "warpspec",
+    "logo_url": "https://logo.clearbit.com/praveenperera.com",
     "free_alternatives": []
   },
   {
