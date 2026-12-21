@@ -62,6 +62,37 @@
     "free_alternatives": []
   },
   {
+    "name": "99% compatible MIT",
+    "tagline": "licensed cleanroom implementation of Apple IIe ROM",
+    "website": "https://openii.gs/",
+    "categories": [
+      "llm"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "99-compatible-mit",
+    "logo_url": "https://logo.clearbit.com/openii.gs",
+    "free_alternatives": []
+  },
+  {
     "name": "A0Lite",
     "tagline": "Agent Zero Lite - the most efficient AI agent.",
     "website": "https://agent-zero.ai",
@@ -2410,7 +2441,9 @@
       "cryptoanalysis",
       "fundamental-analysis",
       "kv-cache",
-      "large-language-models"
+      "large-language-models",
+      "algorithmic-trading",
+      "crypto-trading"
     ],
     "pricing": {
       "has_free_tier": true,
@@ -2632,6 +2665,37 @@
     "free_alternatives": [],
     "status": "active",
     "free_tier_verified_date": "2025-01-01"
+  },
+  {
+    "name": "Femto",
+    "tagline": "Pico CSS rewritten as vanilla CSS",
+    "website": "https://femto.style",
+    "categories": [
+      "llm"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "femto",
+    "logo_url": "https://logo.clearbit.com/femto.style",
+    "free_alternatives": []
   },
   {
     "name": "Firenook",
@@ -3769,7 +3833,10 @@
       "llm",
       "speech",
       "audio",
-      "search"
+      "search",
+      "code",
+      "image",
+      "video"
     ],
     "tags": [
       "free",
@@ -3780,7 +3847,10 @@
       "github",
       "audio-to-midi",
       "automatic-music-transcription",
-      "deep-learning"
+      "deep-learning",
+      "ai-image-generator",
+      "browser",
+      "client-side"
     ],
     "pricing": {
       "has_free_tier": true,
@@ -6134,6 +6204,41 @@
     "free_alternatives": []
   },
   {
+    "name": "Pretrain Index",
+    "tagline": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges,",
+    "website": "https://pretrain-index.pages.dev",
+    "categories": [
+      "llm",
+      "agents"
+    ],
+    "tags": [
+      "open-source",
+      "github",
+      "ai-agents",
+      "cloudflare-pages",
+      "foundation-models"
+    ],
+    "pricing": {
+      "has_free_tier": true,
+      "free_details": "Open source",
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": true,
+      "docs_url": "https://github.com/Sudhendra/pretrain-index/blob/main/README.md",
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "pretrain-index",
+    "logo_url": "https://logo.clearbit.com/pretrain-index.pages.dev",
+    "free_alternatives": []
+  },
+  {
     "name": "Proa",
     "tagline": "A Rust web framework with fast SSR and multi-target rendering",
     "website": "https://proa.so/",
@@ -6798,6 +6903,40 @@
     ],
     "status": "active",
     "free_tier_verified_date": "2025-01-01"
+  },
+  {
+    "name": "Scikit Learn In Rust",
+    "tagline": "Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for l",
+    "website": "https://dmoliveira.github.io/scikit-learn-in-rust/",
+    "categories": [
+      "llm"
+    ],
+    "tags": [
+      "open-source",
+      "github",
+      "algorithms",
+      "artificial-intelligence",
+      "classification"
+    ],
+    "pricing": {
+      "has_free_tier": true,
+      "free_details": "Open source",
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": true,
+      "docs_url": "https://github.com/dmoliveira/scikit-learn-in-rust/blob/main/README.md",
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "scikit-learn-in-rust",
+    "logo_url": "https://logo.clearbit.com/dmoliveira.github.io",
+    "free_alternatives": []
   },
   {
     "name": "Scry, programmable internet search w/ congestion pricing",
@@ -8197,6 +8336,37 @@
     "free_alternatives": []
   },
   {
+    "name": "Undertone",
+    "tagline": "Offline encrypted messaging using near-ultrasonic sound",
+    "website": "https://sparkyniner.github.io/undertone/",
+    "categories": [
+      "audio"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "undertone",
+    "logo_url": "https://logo.clearbit.com/sparkyniner.github.io",
+    "free_alternatives": []
+  },
+  {
     "name": "Use your OpenAI subscription to create audiobooks",
     "tagline": "Use your OpenAI subscription to create audiobooks - AI tool",
     "website": "https://pdftomp3.com/connect-ai/",
@@ -8644,6 +8814,37 @@
     "free_alternatives": []
   },
   {
+    "name": "Which way should your coffee lid hole point?",
+    "tagline": "Which way should your coffee lid hole point? - AI tool",
+    "website": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+    "categories": [
+      "llm"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "which-way-should-your-coffee-lid-hole-point",
+    "logo_url": "https://logo.clearbit.com/suvakov.github.io",
+    "free_alternatives": []
+  },
+  {
     "id": "whisper-openai",
     "name": "Whisper (OpenAI)",
     "tagline": "Open-source speech-to-text model you can self-host for free",
@@ -8676,6 +8877,37 @@
     "free_alternatives": [],
     "status": "active",
     "free_tier_verified_date": "2026-08-20"
+  },
+  {
+    "name": "Whiteboard (YC W26)",
+    "tagline": "code review for the 10k-line PR",
+    "website": "https://whiteboard.build/",
+    "categories": [
+      "code"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "whiteboard-yc-w26",
+    "logo_url": "https://logo.clearbit.com/whiteboard.build",
+    "free_alternatives": []
   },
   {
     "name": "Wikihack",
@@ -8768,6 +9000,40 @@
     "status": "active",
     "id": "wordminos",
     "logo_url": "https://logo.clearbit.com/wordminos.com",
+    "free_alternatives": []
+  },
+  {
+    "name": "World Machine",
+    "tagline": "World Machine is a terrain generation tool used by environment artists and game",
+    "website": "https://galinabell.github.io/world-machine/",
+    "categories": [
+      "code"
+    ],
+    "tags": [
+      "open-source",
+      "github",
+      "artificial-intelligence",
+      "beginner-world-machine",
+      "hello-world"
+    ],
+    "pricing": {
+      "has_free_tier": true,
+      "free_details": "Open source",
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": true,
+      "docs_url": "https://github.com/galinabell/world-machine/blob/main/README.md",
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "world-machine",
+    "logo_url": "https://logo.clearbit.com/galinabell.github.io",
     "free_alternatives": []
   },
   {
